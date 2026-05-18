@@ -1,4 +1,4 @@
-# 🚀 Serverless Image Resizer
+# 🚀 Serverless Image Resizer  
 
 ## 📌 Overview
 This project demonstrates a serverless image processing system on AWS that automatically resizes images whenever they are uploaded to an Amazon S3 bucket. The automation is handled using AWS Lambda functions triggered by S3 upload events.
@@ -15,7 +15,7 @@ To automatically resize uploaded images using a fully serverless architecture wi
 - Amazon S3
 - IAM Roles
 - Python
-- Pillow Library (Python Imaging Library)
+- Pillow Library (Python Imaging Library)   
 
 ---
 
@@ -114,4 +114,4 @@ def lambda_handler(event, context):
 ---
 
 ## 6️⃣ Upload Image
-Upload any image to source bucket and Lambda will resize it automatically.
+Upload any image to source bucket and Lambda will resize it automatically.                
